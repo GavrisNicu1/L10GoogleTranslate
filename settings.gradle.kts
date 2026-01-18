@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "GoogleTranslatorAPI"
+rootProject.name = "L10GoogleTranslate"
 include(":app")
  
